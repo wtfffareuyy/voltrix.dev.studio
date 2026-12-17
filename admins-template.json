@@ -1,6 +1,0 @@
-{
-  "admins": {
-    "cT6ZcYejGie63Hj9o7uPFp8F8ht1": { "email": "duck.dev@voltrix.studio", "role": "owner", "active": true },
-    "G3mxVGcLkvUYIOiarkUupc9rcB43":   { "email": "sgn.dev@voltrix.studio",   "role": "dev",   "active": true }
-  }
-}
